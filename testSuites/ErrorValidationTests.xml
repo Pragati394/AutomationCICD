@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel = "tests" name="Submit Order Test">
+
+<groups>
+ <run>
+      <include name = "ErrorHandling"/>
+ </run>
+</groups>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.SubmitOrderTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+    <test thread-count="5" name="Error Validations Test">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.ErrorValidationsTest"/>
+    </classes>
+  </test>
+
+  
+</suite> <!-- Suite -->

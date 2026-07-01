@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Submit Order Test]" verbose="0">
+  <listeners>
+    <listener class-name="MavenPractice.TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Test(failed)" verbose="0">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.SubmitOrderTest">
+        <methods>
+          <include name="OrderHistory"/>
+          <include name="tearDown"/>
+          <include name="submitOrder" invocation-numbers="0 1"/>
+          <include name="launchApplication"/>
+        </methods>
+      </class> <!-- MavenPractice.ECommerce.tests.SubmitOrderTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Error Validations Test(failed)" verbose="0">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.ErrorValidationsTest">
+        <methods>
+          <include name="ProductErrorValidation"/>
+          <include name="tearDown"/>
+          <include name="launchApplication"/>
+          <include name="LoginErrorValidation"/>
+        </methods>
+      </class> <!-- MavenPractice.ECommerce.tests.ErrorValidationsTest -->
+    </classes>
+  </test> <!-- Error Validations Test(failed) -->
+</suite> <!-- Failed suite [Submit Order Test] -->

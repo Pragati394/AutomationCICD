@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite parallel = "tests" name="Submit Order Test">
+
+<listeners>
+<listener class-name ="MavenPractice.TestComponents.Listeners"/>
+</listeners>
+
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.SubmitOrderTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+    <test thread-count="5" name="Error Validations Test">
+    <classes>
+      <class name="MavenPractice.ECommerce.tests.ErrorValidationsTest"/>
+    </classes>
+  </test>
+
+  
+</suite> <!-- Suite -->
